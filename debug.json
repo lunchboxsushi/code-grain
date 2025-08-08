@@ -1,0 +1,2229 @@
+{
+  "path": "/home/andrei/github/code-grain",
+  "functions": [
+    {
+      "name": "main",
+      "file": "cmd/visualize/main.go",
+      "package": "main",
+      "line_start": 12,
+      "line_end": 72,
+      "complexity": 7,
+      "length": 61,
+      "depth": 15,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewAnalyzer",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 19,
+      "line_end": 24,
+      "complexity": 1,
+      "length": 6,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewAnalyzerWithTests",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 26,
+      "line_end": 31,
+      "complexity": 1,
+      "length": 6,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "Analyze",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 33,
+      "line_end": 72,
+      "complexity": 4,
+      "length": 40,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "SaveResults",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 74,
+      "line_end": 86,
+      "complexity": 3,
+      "length": 13,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateTotalLines",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 88,
+      "line_end": 94,
+      "complexity": 2,
+      "length": 7,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateComplexityStats",
+      "file": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "line_start": 96,
+      "line_end": 122,
+      "complexity": 5,
+      "length": 27,
+      "depth": 9,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "HandleAnalyze",
+      "file": "internal/cli/handlers.go",
+      "package": "cli",
+      "line_start": 15,
+      "line_end": 63,
+      "complexity": 6,
+      "length": 49,
+      "depth": 12,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "HandleQuery",
+      "file": "internal/cli/handlers.go",
+      "package": "cli",
+      "line_start": 65,
+      "line_end": 97,
+      "complexity": 5,
+      "length": 33,
+      "depth": 10,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "HandleOwnership",
+      "file": "internal/cli/handlers.go",
+      "package": "cli",
+      "line_start": 99,
+      "line_end": 123,
+      "complexity": 4,
+      "length": 25,
+      "depth": 8,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "HandleHotspots",
+      "file": "internal/cli/handlers.go",
+      "package": "cli",
+      "line_start": 125,
+      "line_end": 150,
+      "complexity": 4,
+      "length": 26,
+      "depth": 8,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "HandleServe",
+      "file": "internal/cli/handlers.go",
+      "package": "cli",
+      "line_start": 152,
+      "line_end": 179,
+      "complexity": 3,
+      "length": 28,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewHistory",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 15,
+      "line_end": 17,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "AnalyzeHistory",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 19,
+      "line_end": 43,
+      "complexity": 5,
+      "length": 25,
+      "depth": 9,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "getFileHistory",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 45,
+      "line_end": 55,
+      "complexity": 2,
+      "length": 11,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "getFunctionHistory",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 57,
+      "line_end": 70,
+      "complexity": 2,
+      "length": 14,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "parseGitLog",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 72,
+      "line_end": 109,
+      "complexity": 5,
+      "length": 38,
+      "depth": 9,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "parseGitBlame",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 111,
+      "line_end": 170,
+      "complexity": 10,
+      "length": 60,
+      "depth": 19,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateOwnership",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 172,
+      "line_end": 213,
+      "complexity": 7,
+      "length": 42,
+      "depth": 13,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "getLastChanged",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 215,
+      "line_end": 227,
+      "complexity": 4,
+      "length": 13,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateStability",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 229,
+      "line_end": 251,
+      "complexity": 6,
+      "length": 23,
+      "depth": 12,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateChurnRate",
+      "file": "internal/git/history.go",
+      "package": "git",
+      "line_start": 253,
+      "line_end": 269,
+      "complexity": 4,
+      "length": 17,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewGoParser",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 15,
+      "line_end": 19,
+      "complexity": 1,
+      "length": 5,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "ParseFile",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 21,
+      "line_end": 51,
+      "complexity": 5,
+      "length": 31,
+      "depth": 9,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetSupportedExtensions",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 53,
+      "line_end": 55,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetLanguageName",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 57,
+      "line_end": 59,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "analyzeFunction",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 61,
+      "line_end": 79,
+      "complexity": 1,
+      "length": 19,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateComplexity",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 81,
+      "line_end": 94,
+      "complexity": 3,
+      "length": 14,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateDepth",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 96,
+      "line_end": 118,
+      "complexity": 6,
+      "length": 23,
+      "depth": 10,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateFileComplexity",
+      "file": "internal/parser/go_parser.go",
+      "package": "parser",
+      "line_start": 120,
+      "line_end": 126,
+      "complexity": 2,
+      "length": 7,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewBaseParser",
+      "file": "internal/parser/interface.go",
+      "package": "parser",
+      "line_start": 28,
+      "line_end": 33,
+      "complexity": 1,
+      "length": 6,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "ShouldSkipFile",
+      "file": "internal/parser/interface.go",
+      "package": "parser",
+      "line_start": 36,
+      "line_end": 49,
+      "complexity": 3,
+      "length": 14,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "isTestFile",
+      "file": "internal/parser/interface.go",
+      "package": "parser",
+      "line_start": 52,
+      "line_end": 57,
+      "complexity": 1,
+      "length": 6,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewJavaScriptParser",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 18,
+      "line_end": 22,
+      "complexity": 1,
+      "length": 5,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "ParseFile",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 24,
+      "line_end": 63,
+      "complexity": 4,
+      "length": 40,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetSupportedExtensions",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 65,
+      "line_end": 67,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetLanguageName",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 69,
+      "line_end": 71,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "parseFunctionDeclaration",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 73,
+      "line_end": 100,
+      "complexity": 3,
+      "length": 28,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateFunctionBoundaries",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 102,
+      "line_end": 125,
+      "complexity": 4,
+      "length": 24,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateComplexity",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 127,
+      "line_end": 170,
+      "complexity": 11,
+      "length": 44,
+      "depth": 21,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateFileComplexity",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 172,
+      "line_end": 178,
+      "complexity": 2,
+      "length": 7,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "extractPackageName",
+      "file": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "line_start": 180,
+      "line_end": 192,
+      "complexity": 2,
+      "length": 13,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewManager",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 18,
+      "line_end": 30,
+      "complexity": 1,
+      "length": 13,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "RegisterParser",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 33,
+      "line_end": 37,
+      "complexity": 2,
+      "length": 5,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "ParseDirectory",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 40,
+      "line_end": 111,
+      "complexity": 12,
+      "length": 72,
+      "depth": 25,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "shouldSkipFile",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 114,
+      "line_end": 127,
+      "complexity": 3,
+      "length": 14,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "getParserForFile",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 130,
+      "line_end": 133,
+      "complexity": 1,
+      "length": 4,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetSupportedLanguages",
+      "file": "internal/parser/manager.go",
+      "package": "parser",
+      "line_start": 136,
+      "line_end": 147,
+      "complexity": 3,
+      "length": 12,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewTypeScriptParser",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 18,
+      "line_end": 22,
+      "complexity": 1,
+      "length": 5,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetSupportedExtensions",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 24,
+      "line_end": 26,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GetLanguageName",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 28,
+      "line_end": 30,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "ParseFile",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 32,
+      "line_end": 71,
+      "complexity": 4,
+      "length": 40,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "parseFunctionDeclaration",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 73,
+      "line_end": 112,
+      "complexity": 3,
+      "length": 40,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "calculateComplexity",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 114,
+      "line_end": 164,
+      "complexity": 13,
+      "length": 51,
+      "depth": 25,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "extractPackageName",
+      "file": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "line_start": 166,
+      "line_end": 178,
+      "complexity": 2,
+      "length": 13,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewEngine",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 21,
+      "line_end": 23,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "LoadFromFile",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 25,
+      "line_end": 39,
+      "complexity": 3,
+      "length": 15,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "Query",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 41,
+      "line_end": 52,
+      "complexity": 2,
+      "length": 12,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "GenerateOwnershipReport",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 54,
+      "line_end": 64,
+      "complexity": 2,
+      "length": 11,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "FindHotspots",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 66,
+      "line_end": 76,
+      "complexity": 2,
+      "length": 11,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "JSON",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 78,
+      "line_end": 81,
+      "complexity": 1,
+      "length": 4,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "Text",
+      "file": "internal/query/engine.go",
+      "package": "query",
+      "line_start": 83,
+      "line_end": 85,
+      "complexity": 1,
+      "length": 3,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "NewServer",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 18,
+      "line_end": 22,
+      "complexity": 1,
+      "length": 5,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "LoadCodebase",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 24,
+      "line_end": 38,
+      "complexity": 3,
+      "length": 15,
+      "depth": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "Start",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 40,
+      "line_end": 50,
+      "complexity": 1,
+      "length": 11,
+      "depth": 1,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "handleIndex",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 52,
+      "line_end": 75,
+      "complexity": 4,
+      "length": 24,
+      "depth": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "handleCodebaseAPI",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 77,
+      "line_end": 85,
+      "complexity": 2,
+      "length": 9,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "handleComplexityAPI",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 87,
+      "line_end": 102,
+      "complexity": 2,
+      "length": 16,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "handleHotspotsAPI",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 104,
+      "line_end": 132,
+      "complexity": 5,
+      "length": 29,
+      "depth": 9,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "handlePackagesAPI",
+      "file": "internal/server/server.go",
+      "package": "server",
+      "line_start": 134,
+      "line_end": 142,
+      "complexity": 2,
+      "length": 9,
+      "depth": 3,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "name": "main",
+      "file": "main.go",
+      "package": "main",
+      "line_start": 10,
+      "line_end": 51,
+      "complexity": 10,
+      "length": 42,
+      "depth": 12,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "cmd/visualize/main.go",
+      "package": "main",
+      "functions": [
+        "main"
+      ],
+      "lines": 72,
+      "complexity": 7,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/analyzer/analyzer.go",
+      "package": "analyzer",
+      "functions": [
+        "NewAnalyzer",
+        "NewAnalyzerWithTests",
+        "Analyze",
+        "SaveResults",
+        "calculateTotalLines",
+        "calculateComplexityStats"
+      ],
+      "lines": 122,
+      "complexity": 16,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/cli/handlers.go",
+      "package": "cli",
+      "functions": [
+        "HandleAnalyze",
+        "HandleQuery",
+        "HandleOwnership",
+        "HandleHotspots",
+        "HandleServe"
+      ],
+      "lines": 179,
+      "complexity": 22,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/git/history.go",
+      "package": "git",
+      "functions": [
+        "NewHistory",
+        "AnalyzeHistory",
+        "getFileHistory",
+        "getFunctionHistory",
+        "parseGitLog",
+        "parseGitBlame",
+        "calculateOwnership",
+        "getLastChanged",
+        "calculateStability",
+        "calculateChurnRate"
+      ],
+      "lines": 269,
+      "complexity": 46,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/model/types.go",
+      "package": "model",
+      "functions": null,
+      "lines": 105,
+      "complexity": 0,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/parser/go_parser.go",
+      "package": "parser",
+      "functions": [
+        "NewGoParser",
+        "ParseFile",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "analyzeFunction",
+        "calculateComplexity",
+        "calculateDepth",
+        "calculateFileComplexity"
+      ],
+      "lines": 126,
+      "complexity": 20,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/parser/interface.go",
+      "package": "parser",
+      "functions": [
+        "NewBaseParser",
+        "ShouldSkipFile",
+        "isTestFile"
+      ],
+      "lines": 57,
+      "complexity": 5,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/parser/javascript_parser.go",
+      "package": "parser",
+      "functions": [
+        "NewJavaScriptParser",
+        "ParseFile",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "parseFunctionDeclaration",
+        "calculateFunctionBoundaries",
+        "calculateComplexity",
+        "calculateFileComplexity",
+        "extractPackageName"
+      ],
+      "lines": 192,
+      "complexity": 29,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/parser/manager.go",
+      "package": "parser",
+      "functions": [
+        "NewManager",
+        "RegisterParser",
+        "ParseDirectory",
+        "shouldSkipFile",
+        "getParserForFile",
+        "GetSupportedLanguages"
+      ],
+      "lines": 147,
+      "complexity": 22,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/parser/typescript_parser.go",
+      "package": "parser",
+      "functions": [
+        "NewTypeScriptParser",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "ParseFile",
+        "parseFunctionDeclaration",
+        "calculateComplexity",
+        "extractPackageName"
+      ],
+      "lines": 178,
+      "complexity": 25,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/query/engine.go",
+      "package": "query",
+      "functions": [
+        "NewEngine",
+        "LoadFromFile",
+        "Query",
+        "GenerateOwnershipReport",
+        "FindHotspots",
+        "JSON",
+        "Text"
+      ],
+      "lines": 85,
+      "complexity": 12,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "internal/server/server.go",
+      "package": "server",
+      "functions": [
+        "NewServer",
+        "LoadCodebase",
+        "Start",
+        "handleIndex",
+        "handleCodebaseAPI",
+        "handleComplexityAPI",
+        "handleHotspotsAPI",
+        "handlePackagesAPI"
+      ],
+      "lines": 142,
+      "complexity": 20,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    },
+    {
+      "path": "main.go",
+      "package": "main",
+      "functions": [
+        "main"
+      ],
+      "lines": 51,
+      "complexity": 10,
+      "ownership": {
+        "primary_author": "",
+        "authors": null,
+        "last_modified": "0001-01-01T00:00:00Z",
+        "commit_count": 0,
+        "author_stats": null
+      },
+      "history": {
+        "commits": null,
+        "change_count": 0,
+        "last_changed": "0001-01-01T00:00:00Z",
+        "stability": 0,
+        "churn_rate": 0
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "git",
+      "path": "internal/git",
+      "files": [
+        "internal/git/history.go"
+      ],
+      "functions": [
+        "NewHistory",
+        "AnalyzeHistory",
+        "getFileHistory",
+        "getFunctionHistory",
+        "parseGitLog",
+        "parseGitBlame",
+        "calculateOwnership",
+        "getLastChanged",
+        "calculateStability",
+        "calculateChurnRate"
+      ]
+    },
+    {
+      "name": "model",
+      "path": "internal/model",
+      "files": [
+        "internal/model/types.go"
+      ],
+      "functions": []
+    },
+    {
+      "name": "parser",
+      "path": "internal/parser",
+      "files": [
+        "internal/parser/go_parser.go",
+        "internal/parser/interface.go",
+        "internal/parser/javascript_parser.go",
+        "internal/parser/manager.go",
+        "internal/parser/typescript_parser.go"
+      ],
+      "functions": [
+        "NewGoParser",
+        "ParseFile",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "analyzeFunction",
+        "calculateComplexity",
+        "calculateDepth",
+        "calculateFileComplexity",
+        "NewBaseParser",
+        "ShouldSkipFile",
+        "isTestFile",
+        "NewJavaScriptParser",
+        "ParseFile",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "parseFunctionDeclaration",
+        "calculateFunctionBoundaries",
+        "calculateComplexity",
+        "calculateFileComplexity",
+        "extractPackageName",
+        "NewManager",
+        "RegisterParser",
+        "ParseDirectory",
+        "shouldSkipFile",
+        "getParserForFile",
+        "GetSupportedLanguages",
+        "NewTypeScriptParser",
+        "GetSupportedExtensions",
+        "GetLanguageName",
+        "ParseFile",
+        "parseFunctionDeclaration",
+        "calculateComplexity",
+        "extractPackageName"
+      ]
+    },
+    {
+      "name": "query",
+      "path": "internal/query",
+      "files": [
+        "internal/query/engine.go"
+      ],
+      "functions": [
+        "NewEngine",
+        "LoadFromFile",
+        "Query",
+        "GenerateOwnershipReport",
+        "FindHotspots",
+        "JSON",
+        "Text"
+      ]
+    },
+    {
+      "name": "server",
+      "path": "internal/server",
+      "files": [
+        "internal/server/server.go"
+      ],
+      "functions": [
+        "NewServer",
+        "LoadCodebase",
+        "Start",
+        "handleIndex",
+        "handleCodebaseAPI",
+        "handleComplexityAPI",
+        "handleHotspotsAPI",
+        "handlePackagesAPI"
+      ]
+    },
+    {
+      "name": "main",
+      "path": "cmd/visualize",
+      "files": [
+        "cmd/visualize/main.go",
+        "main.go"
+      ],
+      "functions": [
+        "main",
+        "main"
+      ]
+    },
+    {
+      "name": "analyzer",
+      "path": "internal/analyzer",
+      "files": [
+        "internal/analyzer/analyzer.go"
+      ],
+      "functions": [
+        "NewAnalyzer",
+        "NewAnalyzerWithTests",
+        "Analyze",
+        "SaveResults",
+        "calculateTotalLines",
+        "calculateComplexityStats"
+      ]
+    },
+    {
+      "name": "cli",
+      "path": "internal/cli",
+      "files": [
+        "internal/cli/handlers.go"
+      ],
+      "functions": [
+        "HandleAnalyze",
+        "HandleQuery",
+        "HandleOwnership",
+        "HandleHotspots",
+        "HandleServe"
+      ]
+    }
+  ],
+  "metadata": {
+    "analyzed_at": "2025-08-08T12:13:17.922669347-04:00",
+    "total_files": 13,
+    "total_functions": 71,
+    "total_lines": 1725,
+    "git_history": true,
+    "complexity": {
+      "average_function_length": 19.140845070422536,
+      "average_complexity": 3.295774647887324,
+      "max_complexity": 13,
+      "complex_functions": 3
+    }
+  }
+}

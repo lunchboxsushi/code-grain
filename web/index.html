@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Grain - Codebase Analysis</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 30px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .stat-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        .chart-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .chart-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px;
+            height: 400px;
+            position: relative;
+        }
+        .chart-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .chart-wrapper {
+            height: 320px;
+            position: relative;
+        }
+        .chart-wrapper canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+        .hotspots {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            padding: 20px;
+        }
+        .hotspot-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .hotspot-item:last-child {
+            border-bottom: none;
+        }
+        .complexity-badge {
+            background: #ff4757;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+        .complexity-medium {
+            background: #ffa502;
+        }
+        .complexity-low {
+            background: #2ed573;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Code Grain</h1>
+            <p>Codebase Analysis Dashboard</p>
+        </div>
+        
+        <div class="content">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalFiles">-</div>
+                    <div class="stat-label">Files</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="totalFunctions">-</div>
+                    <div class="stat-label">Functions</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="totalLines">-</div>
+                    <div class="stat-label">Lines of Code</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="avgComplexity">-</div>
+                    <div class="stat-label">Avg Complexity</div>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <div class="chart-card">
+                    <div class="chart-title">Complexity Distribution</div>
+                    <div class="chart-wrapper">
+                        <canvas id="complexityChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-card">
+                    <div class="chart-title">Function Size Distribution</div>
+                    <div class="chart-wrapper">
+                        <canvas id="sizeChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hotspots">
+                <div class="chart-title">Complexity Hotspots</div>
+                <div id="hotspotsList">
+                    <p>Loading...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Store chart references to prevent duplicates
+        let complexityChart = null;
+        let sizeChart = null;
+        let isLoading = false;
+
+        // Load data and initialize dashboard
+        async function loadDashboard() {
+            // Prevent multiple simultaneous calls
+            if (isLoading) {
+                console.log('Dashboard already loading, skipping...');
+                return;
+            }
+            
+            isLoading = true;
+            try {
+                const response = await fetch('/api/codebase');
+                const data = await response.json();
+                
+                updateStats(data);
+                createComplexityChart(data);
+                createSizeChart(data);
+                updateHotspots(data);
+            } catch (error) {
+                console.error('Failed to load dashboard data:', error);
+            } finally {
+                isLoading = false;
+            }
+        }
+
+        function updateStats(data) {
+            document.getElementById('totalFiles').textContent = data.metadata.total_files;
+            document.getElementById('totalFunctions').textContent = data.metadata.total_functions;
+            document.getElementById('totalLines').textContent = data.metadata.total_lines.toLocaleString();
+            document.getElementById('avgComplexity').textContent = data.metadata.complexity.average_complexity.toFixed(1);
+        }
+
+        function createComplexityChart(data) {
+            const ctx = document.getElementById('complexityChart').getContext('2d');
+            
+            // Destroy existing chart if it exists
+            if (complexityChart) {
+                console.log('Destroying existing complexity chart');
+                complexityChart.destroy();
+                complexityChart = null;
+            }
+            
+            // Group functions by complexity ranges
+            const ranges = { '1-3': 0, '4-6': 0, '7-9': 0, '10+': 0 };
+            data.functions.forEach(fn => {
+                if (fn.complexity <= 3) ranges['1-3']++;
+                else if (fn.complexity <= 6) ranges['4-6']++;
+                else if (fn.complexity <= 9) ranges['7-9']++;
+                else ranges['10+']++;
+            });
+
+            complexityChart = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: Object.keys(ranges),
+                    datasets: [{
+                        data: Object.values(ranges),
+                        backgroundColor: ['#2ed573', '#ffa502', '#ff4757', '#ff3838'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+        }
+
+        function createSizeChart(data) {
+            const ctx = document.getElementById('sizeChart').getContext('2d');
+            
+            // Destroy existing chart if it exists
+            if (sizeChart) {
+                console.log('Destroying existing size chart');
+                sizeChart.destroy();
+                sizeChart = null;
+            }
+            
+            // Group functions by size ranges
+            const ranges = { '1-10': 0, '11-25': 0, '26-50': 0, '50+': 0 };
+            data.functions.forEach(fn => {
+                if (fn.length <= 10) ranges['1-10']++;
+                else if (fn.length <= 25) ranges['11-25']++;
+                else if (fn.length <= 50) ranges['26-50']++;
+                else ranges['50+']++;
+            });
+
+            sizeChart = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: Object.keys(ranges),
+                    datasets: [{
+                        label: 'Functions',
+                        data: Object.values(ranges),
+                        backgroundColor: '#667eea',
+                        borderColor: '#5a6fd8',
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        }
+
+        function updateHotspots(data) {
+            const hotspotsList = document.getElementById('hotspotsList');
+            
+            // Sort functions by complexity
+            const sortedFunctions = data.functions
+                .sort((a, b) => b.complexity - a.complexity)
+                .slice(0, 10);
+
+            hotspotsList.innerHTML = sortedFunctions.map(fn => {
+                const complexityClass = fn.complexity > 10 ? 'complexity-badge' : 
+                                      fn.complexity > 6 ? 'complexity-badge complexity-medium' : 
+                                      'complexity-badge complexity-low';
+                
+                return `
+                    <div class="hotspot-item">
+                        <div>
+                            <strong>${fn.name}</strong>
+                            <br>
+                            <small>${fn.file} (${fn.package})</small>
+                        </div>
+                        <div>
+                            <span class="${complexityClass}">Complexity: ${fn.complexity}</span>
+                            <br>
+                            <small>${fn.length} lines</small>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Initialize dashboard when page loads
+        let hasLoaded = false;
+        document.addEventListener('DOMContentLoaded', () => {
+            if (hasLoaded) {
+                console.log('Dashboard already loaded, skipping...');
+                return;
+            }
+            hasLoaded = true;
+            console.log('Loading dashboard...');
+            // Small delay to ensure DOM is fully ready
+            setTimeout(loadDashboard, 100);
+        });
+    </script>
+</body>
+</html> 
